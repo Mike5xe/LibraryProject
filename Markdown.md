@@ -55,4 +55,5 @@
     - Добавляем в Billing условия повышения и понижения ReaderGrade
     - Внедряем автоматическое и ручное назначение ReaderGrade для ReaderTicket
     - Добавляем в Billing назначение оценок от ReaderTicket для Book с определённого ReaderGrade
-    - 
+
+Дополнить.
